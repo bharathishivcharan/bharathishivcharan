@@ -12,9 +12,13 @@ I enjoy building projects that go beyond training a model. The part I enjoy most
 
 ## What I Enjoy Building
 🚀 Production ML systems
+
 📈 Time-series analytics
+
 🤖 AI Evaluation
+
 🛠️ Data engineering
+
 📊 Predictive modeling
 
 
