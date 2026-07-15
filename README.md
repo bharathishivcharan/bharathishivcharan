@@ -4,7 +4,7 @@ I enjoy building machine learning systems that start with messy data and end wit
 
 ## ⭐ Featured Projects
 
-- 🚀 **[ML-PulseChecker](https://github.com/bharathishivcharan/ML-PulseChecker)** — End-to-end product analytics, predictive modeling, and production ML monitoring.
+- 🚀 **[ML-PulseChecker](https://github.com/bharathishivcharan/ML-PulseChecker)** — End-to-end ML pipeline for predictive modeling, experimentation, explainability, and production monitoring.
 
 - 🏎️ **[Apex Intelligence](https://github.com/bharathishivcharan/ApexIntelligence)** — Real-time Formula 1 telemetry analytics platform with automated data pipelines.
 
